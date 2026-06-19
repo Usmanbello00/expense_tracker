@@ -1,0 +1,6 @@
+{
+  "name": "TotalFinance Telegram Bot",
+  "description": "Durable AI-powered expense tracking and financial assistant Telegram Bot with full-featured analytics dashboard, budgets, wallet managers, visual statistics, and an interactive testing console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

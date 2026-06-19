@@ -1,0 +1,50 @@
+{
+  "rules": [
+    {
+      "collection": "users",
+      "description": "Store user profiles and telegram identification",
+      "fields": [
+        { "name": "telegram_id", "type": "string" },
+        { "name": "is_admin", "type": "boolean" },
+        { "name": "currency", "type": "string" },
+        { "name": "language", "type": "string" },
+        { "name": "created_at", "type": "timestamp" }
+      ],
+      "access": "authenticated users can read/write their own document, admins can read/write all"
+    },
+    {
+      "collection": "transactions",
+      "description": "Store all transactions (expenses and incomes)",
+      "fields": [
+        { "name": "user_id", "type": "string" },
+        { "name": "type", "type": "string" },
+        { "name": "amount", "type": "number" },
+        { "name": "category", "type": "string" },
+        { "name": "wallet", "type": "string" },
+        { "name": "description", "type": "string" },
+        { "name": "date", "type": "timestamp" }
+      ],
+      "access": "authenticated users can read/write their own transactions, admins can read all"
+    },
+    {
+      "collection": "wallets",
+      "description": "Store user wallets",
+      "fields": [
+        { "name": "user_id", "type": "string" },
+        { "name": "name", "type": "string" },
+        { "name": "balance", "type": "number" }
+      ],
+      "access": "authenticated users can read/write their own wallets, admins can read all"
+    },
+    {
+      "collection": "budgets",
+      "description": "Store user monthly budgets",
+      "fields": [
+        { "name": "user_id", "type": "string" },
+        { "name": "category_id", "type": "string" },
+        { "name": "monthly_limit", "type": "number" }
+      ],
+      "access": "authenticated users can read/write their own budgets, admins can read all"
+    }
+  ]
+}
